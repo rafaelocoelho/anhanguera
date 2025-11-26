@@ -1,0 +1,46 @@
+### 1. Diretórios e Arquivos de Build/Compilação ###
+# Diretório 'build' gerado pelo processo de compilação
+WebOne/build/
+
+# Diretório 'target' ou 'dist' (se for usado em vez de 'build')
+dist/
+target/
+
+# Logs de compilação ou execução
+*.log
+log/
+
+### 2. Dependências de Bibliotecas (JARs) ###
+# Os JARs na pasta WEB-INF/lib geralmente são incluídos no Git
+# APENAS se o projeto não usa um gerenciador de dependências (como Maven/Gradle)
+# Se você usa Maven/Gradle e está versionando esses JARs, considere *excluir* o diretório `lib`
+# e depender apenas do Maven/Gradle para baixar as dependências.
+#
+# Se você NÃO usa Maven/Gradle, talvez precise manter a linha abaixo COMENTADA
+# para incluir os JARs, mas isso é desencorajado.
+# WebOne/WEB-INF/lib/
+
+# Arquivos temporários ou de lock
+*.class
+*.jar
+*.war
+*.zip
+
+### 3. Arquivos Específicos do NetBeans ###
+# Arquivos gerados pelo NetBeans que contêm configurações de ambiente local.
+# Eles devem ser ignorados para evitar conflitos entre desenvolvedores.
+/WebOne/*.iml
+/WebOne/.idea/
+
+# Arquivos e pastas do NetBeans
+nbproject/private/
+nbproject/genfiles/
+nbproject/project.properties
+*.orig
+
+### 4. Arquivos Temporários e do Sistema Operacional ###
+# Arquivos temporários do OS X (macOS)
+.DS_Store
+
+# Arquivos temporários do Windows
+Thumbs.db
